@@ -51,8 +51,6 @@ const techCategories = {
     "Express",
     "REST APIs",
     "JSON-RPC",
-    "GraphQL",
-    "PostgreSQL",
   ],
   "Cloud & Infrastructure": [
     "Azure",
@@ -86,14 +84,12 @@ const techCategories = {
   "State Management": [
     "Redux",
     "redux-saga",
-    "React Query",
     "Context API",
   ],
   "Testing & Quality": [
     "Jest",
     "React Testing Library",
     "Playwright",
-    "Cypress",
     "ESLint",
     "Lighthouse",
     "Accessibility (WCAG)",
@@ -105,7 +101,6 @@ const techCategories = {
     "Figma",
     "Postman",
     "Application Insights",
-    "Sentry",
   ],
 };
 
