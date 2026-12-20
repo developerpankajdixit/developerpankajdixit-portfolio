@@ -5,21 +5,21 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About Pankaj Dixit | AI Engineer & Full-Stack Developer",
   description:
-    "AI Engineer with 10+ years of production experience: Copilot rollout and troubleshooting, MCP servers, GenAI automation, AI adoption programs, and AI-powered developer tooling. Remote-first.",
+    "AI Engineer with 10+ years of production experience: AI agents, RAG pipelines, MCP servers, and GenAI applications on Azure OpenAI, built with Python, Node.js/TypeScript, and React. Remote-first.",
 };
 
 const strengths = [
   {
     title: "GenAI Engineering",
-    text: "LLM-powered applications, MCP (Model Context Protocol) servers, and Copilot-driven automation built as real, deployable software.",
+    text: "AI agents, RAG pipelines, and LLM-powered applications on Azure OpenAI, grounded in real data and built as deployable software, with guardrails and human review.",
   },
   {
-    title: "Developer Experience",
-    text: "Automating onboarding, environment setup, and repetitive workflows so teams spend hours on product, not plumbing.",
+    title: "Python & Node.js Backends",
+    text: "REST APIs and services in Python (FastAPI, Flask) and Node.js/TypeScript, plus production MCP servers that connect AI to real systems.",
   },
   {
-    title: "AI Adoption & Support",
-    text: "Copilot rollout, configuration, and troubleshooting, with prompt-engineering coaching and AI Champion enablement that move a whole team from curious to certified.",
+    title: "Developer Experience & AI Adoption",
+    text: "Automating onboarding and repetitive workflows, and leading Copilot enablement as AI Champion, so teams spend hours on product, not plumbing.",
   },
   {
     title: "Full-Stack Delivery",
@@ -29,31 +29,52 @@ const strengths = [
 
 const techCategories = {
   "AI & GenAI": [
-    "GitHub Copilot",
-    "Microsoft 365 Copilot",
-    "MCP (Model Context Protocol)",
     "AI Agents / Agentic Workflows",
     "RAG (Retrieval-Augmented Generation)",
     "Azure OpenAI",
-    "Azure AI Search",
+    "Azure AI Search (Hybrid Retrieval)",
     "Microsoft Agent Framework",
-    "Prompt Engineering",
+    "MCP (Model Context Protocol)",
     "LLM Application Development",
+    "Prompt Engineering",
     "Responsible AI",
+    "GitHub Copilot",
+    "Microsoft 365 Copilot",
     "AI Adoption & Enablement",
+  ],
+  "Backend & APIs": [
+    "Python",
+    "FastAPI",
+    "Flask",
+    "Pydantic",
+    "Node.js",
+    "Express",
+    "REST APIs",
+    "JSON-RPC",
+    "GraphQL",
+    "PostgreSQL",
+  ],
+  "Cloud & Infrastructure": [
+    "Azure",
+    "Azure Functions",
+    "Event Grid / Service Bus",
+    "Azure DevOps",
+    "Azure App Service",
+    "Google Cloud",
+    "Vercel",
+  ],
+  "DevOps & CI/CD": [
+    "Docker",
+    "PowerShell Automation",
+    "Azure PIM / RBAC",
+    "GitHub Actions",
+    "Azure Pipelines",
   ],
   "Machine Learning & MLOps": [
     "Machine Learning on Google Cloud",
     "MLOps (Vertex AI)",
     "BigQuery ML",
     "Vertex AI Notebooks",
-  ],
-  "Cloud & Infrastructure": [
-    "Azure",
-    "Google Cloud",
-    "Azure DevOps",
-    "Azure App Service",
-    "Vercel",
   ],
   "Frontend Core": [
     "React",
@@ -67,21 +88,6 @@ const techCategories = {
     "redux-saga",
     "React Query",
     "Context API",
-  ],
-  "Backend & APIs": [
-    "Node.js",
-    "Python",
-    "REST APIs",
-    "JSON-RPC",
-    "GraphQL",
-    "PostgreSQL",
-  ],
-  "DevOps & CI/CD": [
-    "Docker",
-    "PowerShell Automation",
-    "Azure PIM / RBAC",
-    "GitHub Actions",
-    "Azure Pipelines",
   ],
   "Testing & Quality": [
     "Jest",
@@ -110,7 +116,7 @@ const recognition = [
   },
   {
     title: "CodeRush 2026 Finalist",
-    text: "IncidentIQ selected in the Top 6 of 70+ submissions.",
+    text: "IncidentIQ selected in the Top 6 of 70+ teams.",
   },
   {
     title: "AI White Belt Certification",
@@ -123,8 +129,18 @@ const recognition = [
 ];
 
 const certifications = {
+  "Microsoft Partner Skilling (LevelUp, 2026)": [
+    "Frontier Transformation Engineer journey: all 19 courses and assessments completed",
+    "Accelerate Agentic AI",
+    "Agent 365: Observe, Govern and Secure AI Agents",
+    "Microsoft Fabric IQ & Data Agents",
+    "Work IQ, Copilot & Agents",
+    "Microsoft IQ",
+    "Hypervelocity Engineering Framework",
+    "AI Center of Excellence",
+  ],
   "AI & GenAI": [
-    "GitHub Copilot Certification (2026)",
+    "GitHub Copilot Certification (GH-300, 2026)",
     "AI White Belt",
     "Prompt Engineering for Everyone (2025)",
     "Introduction to Generative AI",
@@ -163,14 +179,14 @@ export default function About() {
           <div>
             <p className="eyebrow">About Pankaj</p>
             <h1 className="mt-3 text-4xl font-bold leading-tight text-zinc-950 sm:text-5xl">
-              An AI engineer who ships the tooling and gets teams using it.
+              An AI engineer who builds GenAI systems and ships them to production.
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-8 text-zinc-600 sm:text-lg">
-              I help engineering teams adopt, configure, and troubleshoot AI
-              developer tools, and I build AI-powered automation, MCP servers,
-              and Copilot-driven tooling as production software. My work sits
-              where GenAI, developer experience, and measurable business
-              outcomes meet. Remote-first, open to hybrid or on-site.
+              I build AI agents, RAG pipelines, MCP servers, and LLM-powered
+              automation as production software, with Python, Node.js/TypeScript,
+              and React on Azure. I also lead AI adoption, so the tools I ship
+              are the tools teams actually use. Remote-first, open to hybrid or
+              on-site.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/#projects" className="btn-primary">
@@ -218,16 +234,18 @@ export default function About() {
               The toolkit I use to build and ship AI-powered software.
             </h2>
             <p className="mt-4 text-base leading-8 text-zinc-600">
-              My focus is on practical GenAI engineering: LLM-powered
-              applications, MCP servers, and Copilot-driven automation that
-              remove manual steps from real workflows. I treat AI features as
-              production software: designed, tested, deployed, and adopted.
+              My focus is on practical GenAI engineering: AI agents, RAG
+              pipelines, LLM-powered applications, and MCP servers that remove
+              manual steps from real workflows. IncidentIQ, my agentic
+              incident-response system, now runs in production and routes live
+              incidents to the right owner. I treat AI features as production
+              software: designed, tested, deployed, and adopted.
             </p>
             <p className="mt-4 text-base leading-8 text-zinc-600">
               That AI work stands on 10+ years of full-stack delivery. I build
-              React/Next.js applications in TypeScript, connect them to modern
-              APIs, and ship them with automated CI/CD, containerized builds, and
-              cloud hosting on Azure or Google Cloud.
+              backends and APIs in Python and Node.js, React/Next.js front ends
+              in TypeScript, and ship them with automated CI/CD, containerized
+              builds, and cloud hosting on Azure or Google Cloud.
             </p>
             <p className="mt-4 text-base leading-8 text-zinc-600">
               I also drive AI adoption directly. As an AI Champion I ran weekly
@@ -294,10 +312,10 @@ export default function About() {
               Backed by hands-on AI, ML, and cloud training.
             </h2>
             <p className="mt-4 text-base leading-8 text-zinc-600">
-              A focused learning track across Generative AI, MLOps, and Google
-              Cloud, completed through Tech Mahindra and Google Cloud Skills
-              Boost, alongside core engineering and ways-of-working
-              certifications.
+              A focused learning track across agentic AI, Generative AI, MLOps,
+              and Google Cloud, completed through Microsoft partner skilling
+              (LevelUp), Tech Mahindra, and Google Cloud Skills Boost. AI-103 and
+              AB-100 certification exams are scheduled next.
             </p>
           </div>
           <div className="space-y-6">

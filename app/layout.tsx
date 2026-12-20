@@ -18,17 +18,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pankaj Dixit | AI Engineer & Full-Stack Developer",
+  title: "Pankaj Dixit | AI Engineer, Python & GenAI Applications",
   description:
-    "AI Engineer helping teams adopt, configure, and troubleshoot AI developer tools: GitHub Copilot, MCP servers, and GenAI automation. 10+ years of production engineering, currently on the Microsoft Xbox account at Tech Mahindra. Remote-first, open to hybrid or on-site.",
+    "AI Engineer building GenAI applications, AI agents, RAG pipelines, and MCP servers on Azure OpenAI, with Python, Node.js/TypeScript, and React. 10+ years of production engineering, currently on the Microsoft Xbox account at Tech Mahindra. Remote-first, open to hybrid or on-site.",
   keywords: [
-    "AI Tools Support Engineer",
-    "AI Support Engineer",
-    "Copilot Enablement",
-    "AI Adoption",
-    "Developer Tooling Support",
-    "Remote AI Engineer",
     "AI Engineer",
+    "GenAI Engineer",
+    "Python",
+    "FastAPI",
+    "AI Agents",
+    "Agentic AI",
+    "RAG",
+    "Retrieval-Augmented Generation",
+    "Azure OpenAI",
+    "Remote AI Engineer",
     "GenAI",
     "Generative AI",
     "MCP",
@@ -36,7 +39,7 @@ export const metadata: Metadata = {
     "GitHub Copilot",
     "LLM applications",
     "Full-Stack Developer",
-    "Python",
+    "Node.js",
     "Machine Learning",
     "React",
     "Next.js",
@@ -44,9 +47,9 @@ export const metadata: Metadata = {
     "Pankaj Dixit",
   ],
   openGraph: {
-    title: "Pankaj Dixit | AI Engineer & Full-Stack Developer",
+    title: "Pankaj Dixit | AI Engineer, Python & GenAI Applications",
     description:
-      "Helping engineering teams adopt and troubleshoot AI developer tools (MCP servers, Copilot enablement, GenAI automation) on an 10+ year full-stack engineering foundation. Remote-first.",
+      "Building GenAI applications, AI agents, RAG pipelines, and MCP servers that run in production, on a 10+ year full-stack engineering foundation. Remote-first.",
     images: [
       {
         url: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",

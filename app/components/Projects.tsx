@@ -59,6 +59,7 @@ const projects: Project[] = [
       "Architected a five-stage agentic pipeline (ingest, analyze, decide, act, learn) on the Microsoft Agent Framework and Azure OpenAI that takes a raw alert to a draft, merge-ready pull request",
       "Grounded every recommendation in retrieval over past incidents and runbooks (Azure AI Search), with a confidence gate so the agent escalates instead of hallucinating a fix",
       "Made human review mandatory before any merge, with a PII and secret scrubber and a full audit log on every action",
+      "Took it from proof of concept to production, where it now triages and routes live incidents to the right owner on its own, removing manual bug assignment for the SRE team",
     ],
     metrics: [
       { label: "Alert to draft fix (POC)", value: "<10 min" },
@@ -68,7 +69,7 @@ const projects: Project[] = [
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80",
     alt: "AI incident intelligence dashboard and analytics",
-    note: "My own concept, architecture, and build. Full implementation details shared on request.",
+    note: "Running in production. My own concept, architecture, and build. Full implementation details shared on request.",
     caseStudy: "incidentiq",
   },
   {
@@ -257,7 +258,7 @@ export default function Projects() {
       <div className="max-w-4xl">
         <p className="eyebrow">Selected Work</p>
         <h2 className="mt-3 text-3xl font-bold leading-tight text-zinc-950 sm:text-4xl">
-          AI tooling and full-stack delivery with measurable impact.
+          GenAI systems and full-stack delivery with measurable impact.
         </h2>
         <p className="mt-4 text-base leading-8 text-zinc-600 sm:text-lg">
           Every project below is framed by problem, contribution, and

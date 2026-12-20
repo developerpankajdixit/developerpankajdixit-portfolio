@@ -133,11 +133,11 @@ export const caseStudies: CaseStudy[] = [
     slug: "incidentiq",
     navTitle: "IncidentIQ: AI Agent for Incident Response",
     cardSummary:
-      "An AI agent that takes a live system alert and turns it into a ready-to-review fix, with a person approving every change.",
+      "An AI agent, now running in production, that takes a live system alert, routes it to the right owner, and turns it into a ready-to-review fix, with a person approving every change.",
     eyebrow: "Microsoft Xbox · Tech Mahindra · CodeRush 2026 Finalist",
     title: "IncidentIQ: from a system alert to a ready-to-review fix.",
     summary:
-      "An AI agent for handling production problems. When an alert comes in, it sorts it, looks up similar past incidents, suggests the likely cause, and drafts a fix, but a person reviews and approves every change.",
+      "An AI agent for handling production problems, now running in production on the Microsoft Xbox account. When an alert comes in, it sorts it, routes it to the right owner, looks up similar past incidents, suggests the likely cause, and drafts a fix, but a person reviews and approves every change.",
     heroImage:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80",
     heroAlt: "AI incident intelligence dashboard and analytics",
@@ -146,9 +146,9 @@ export const caseStudies: CaseStudy[] = [
       "When something broke, engineers created tickets by hand hours later, around 30% of incidents went to the wrong team, and real investigation only started after 20 to 40 minutes of reading logs. The same problems were investigated again and again, because nothing remembered past fixes.",
     impactHeading: "Hours of busywork became minutes of review.",
     impact: [
-      { label: "Alert to draft fix (proof of concept)", value: "<10 min" },
       { label: "Routing accuracy (proof of concept)", value: "95%" },
-      { label: "Human review", value: "Every change" },
+      { label: "Alert to draft fix (proof of concept)", value: "<10 min" },
+      { label: "Status", value: "In production" },
     ],
     approachEyebrow: "Design Decisions",
     approachHeading: "Safety built in from the start.",
@@ -173,7 +173,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         title: "Decide",
-        text: "It sets the severity, picks the right team, and suggests a likely cause, along with a confidence score.",
+        text: "It sets the severity, routes the incident to the right owner, and suggests a likely cause, along with a confidence score.",
       },
       {
         title: "Act",
@@ -220,8 +220,8 @@ export const caseStudies: CaseStudy[] = [
     ],
     closingHeading: "Agentic AI that stays accountable.",
     closingText:
-      "The interesting part is not calling an AI model. It is the grounding in real history, the confidence checks, and the rule that a person approves everything, which together make the automation trustworthy. The numbers here are from a proof-of-concept, not a full company-wide rollout.",
-    note: "POC complete, intelligence layer in progress. My own concept and architecture; full implementation details shared on request.",
+      "The interesting part is not calling an AI model. It is the grounding in real history, the confidence checks, and the rule that a person approves everything, which together make the automation trustworthy. It started as a proof of concept, which produced the numbers above, and now runs in production, routing live incidents to the right owner without manual SRE assignment.",
+    note: "Running in production on the Microsoft Xbox account. My own concept, architecture, and build; full implementation details shared on request.",
   },
   {
     slug: "shieldai",

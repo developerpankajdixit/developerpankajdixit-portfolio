@@ -9,8 +9,8 @@ const proofPoints = [
     label: "developer onboarding time, automated with an AI-powered MCP server",
   },
   {
-    value: "80+ hrs",
-    label: "engineering time saved per new developer",
+    value: "95%",
+    label: "incident-routing accuracy for IncidentIQ, now running in production",
   },
   {
     value: "17+",
@@ -18,28 +18,28 @@ const proofPoints = [
   },
   {
     value: "Top 6 / 70+",
-    label: "CodeRush 2026 Finalist for IncidentIQ, an AI incident-intelligence platform",
+    label: "CodeRush 2026 Finalist for IncidentIQ, an agentic incident-response system",
   },
 ];
 
 const services = [
   {
-    title: "GenAI Application & Tooling",
-    text: "LLM-powered apps, MCP (Model Context Protocol) servers, and Copilot-driven automation that remove manual steps from real engineering workflows.",
+    title: "GenAI Applications & Agents",
+    text: "AI agents, RAG pipelines, and LLM-powered apps on Azure OpenAI, grounded in real data, with confidence checks, human review, and cost controls built in.",
   },
   {
-    title: "AI Tools Support & Enablement",
-    text: "Copilot rollout, configuration, and troubleshooting, plus prompt-engineering coaching and AI Champion programs that raise an organization's AI readiness and certification rates.",
+    title: "Python & Node.js Backends",
+    text: "REST APIs and services in Python (FastAPI, Flask) and Node.js/TypeScript, including production MCP servers that connect AI to real engineering systems.",
   },
   {
-    title: "Full-Stack Product Delivery",
-    text: "Production React/Next.js and TypeScript front ends, API integration, and cloud deployment on Azure, the engineering base that ships AI features for real.",
+    title: "Full-Stack Delivery & AI Enablement",
+    text: "Production React/Next.js front ends and Azure delivery, plus Copilot enablement and AI Champion programs that get the whole team using what ships.",
   },
 ];
 
 const process = [
   "Find the manual, repetitive workflow that is quietly costing the team hours.",
-  "Design an AI-assisted solution (MCP server, Copilot flow, or LLM automation) around the real task.",
+  "Design an AI solution (agent, RAG pipeline, MCP server, or LLM automation) around the real task.",
   "Build it as production software with guardrails, not a one-off script.",
   "Measure the saved time and adoption, then enable the wider team to use it.",
 ];
@@ -98,18 +98,18 @@ export default function Home() {
           <div className="hero-image-mask absolute inset-0" />
           <div className="relative flex min-h-[560px] flex-col justify-between p-5 sm:p-8 lg:p-10">
             <div className="max-w-3xl pt-10 sm:pt-14 lg:pt-16">
-              <p className="eyebrow text-emerald-200">AI Engineer · GenAI, MCP &amp; Copilot · Full-Stack</p>
+              <p className="eyebrow text-emerald-200">AI Engineer · Python &amp; GenAI · Agents, RAG &amp; MCP · Full-Stack</p>
               <h1 className="mt-4 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-                I help engineering teams adopt AI tools, and build the ones that
-                save them real hours.
+                I build GenAI systems that take real work off engineering
+                teams, and ship them to production.
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-8 text-zinc-100 sm:text-lg">
                 I am Pankaj Dixit, an AI engineer with a full-stack foundation.
-                I roll out, troubleshoot, and teach GenAI tooling (Copilot, MCP
-                servers, LLM automation) and build it as production software,
-                currently on the Microsoft Xbox account at Tech Mahindra, on an
-                10+ year engineering base. Remote-first, open to hybrid or
-                on-site.
+                I build AI agents, RAG pipelines, and MCP servers on Azure
+                OpenAI with Python, Node.js/TypeScript, and React, and run them
+                as production software. Currently on the Microsoft Xbox account
+                at Tech Mahindra, on a 10+ year engineering base. Remote-first,
+                open to hybrid or on-site.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link href="#projects" className="btn-primary min-w-[11rem] border-white bg-white text-zinc-950 hover:border-emerald-300 hover:bg-emerald-300">
@@ -145,8 +145,8 @@ export default function Home() {
               <p className="mt-4 text-base leading-8 text-zinc-600 sm:text-lg">
                 This page moves from proof to projects, then into focus areas and
                 direct contact. It answers one question for a hiring team fast:
-                can Pankaj ship GenAI tooling that delivers measurable results,
-                not just demos?
+                can Pankaj ship GenAI systems that deliver measurable results in
+                production, not just demos?
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 <span className="rounded-full border border-zinc-300 bg-white px-3 py-1 text-xs font-semibold text-zinc-700">
@@ -191,8 +191,8 @@ export default function Home() {
             </h2>
             <p className="mt-4 text-base leading-8 text-zinc-600">
               For AI, platform, and product teams that need an engineer who can
-              build GenAI tooling and ship it as dependable production software,
-              then get the rest of the team using it.
+              build GenAI systems and ship them as dependable production
+              software, then get the rest of the team using them.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
@@ -245,8 +245,7 @@ export default function Home() {
             <div>
               <p className="eyebrow text-emerald-200">Open to Opportunities</p>
               <h2 className="mt-3 text-3xl font-bold leading-tight sm:text-4xl">
-                Open to AI tools support, AI engineer, and GenAI-focused
-                full-stack roles.
+                Open to AI engineer, GenAI, and Python backend roles.
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-8 text-zinc-200">
                 Reach out directly through email, LinkedIn, or GitHub. Recruiters
